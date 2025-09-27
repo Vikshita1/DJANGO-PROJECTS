@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body bgcolor="lightblue">
+    <center>
+        <h1> Student Databse</h1>
+        <table border = "2px">
+            <tr>
+                <th>NAME</th>
+                <th> AGE</th>
+                <th> DOB </th>
+                <th> MARKS </th>
+                <th> PLACE </th>
+                <th> EMAIL </th>
+            </tr>
+            {% for i in stud %}
+            <tr>
+                <td> {{ i.name }} </td>
+                <td> {{ i.age }} </td>
+                <td> {{ i.dob }} </td>
+                <td> {{ i.marks }} </td>
+                <td> {{ i.place }} </td>
+                <td> {{ i.email }} </td>
+                <td> <a href = "/delete/{{ i.id }}"> DELETE </a> </td>
+                <td> <a href = "/update/{{ i.id }}"> UPDATE </a> </td>
+            </tr>
+            {% endfor %}    
+            <td><a href="/insert/{{i.id}}"> Do you want to insert new data? </a></td>
+        </table>
+    </center>
+</body>
+</html>

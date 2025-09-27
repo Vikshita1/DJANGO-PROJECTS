@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body bgcolor="lightgreen">
+    <center>
+        <h1> Updation Form </h1>
+        <form method="Post">
+            Name:<input type="text" name="name" value="{{stud.name}}">
+            <br> <br>
+            Age:<input type="number" name="age" value="{{stud.age}}">
+            <br> <br>
+            Dob:<input type="date" name="dob" value="{{stud.dob}}">
+            <br> <br>
+            Marks:<input type="number" name="marks" value="{{stud.marks}}">
+            <br> <br>
+            Place:<input type="text" name="place" value="{{stud.place}}">
+            <br><br>
+            Email:<input type="email" name="email" value="{{stud.email}}">
+            {% csrf_token %}
+
+            <button>Submit</button>
+        </form>
+    </center>
+</body>
+</html>

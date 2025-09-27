@@ -1,0 +1,16 @@
+h1{
+    color: red;
+}
+
+h2{
+    color: green;
+}
+img{
+    height: 200px;
+    width: 200px;
+    border: solid black 2px;
+}
+div{
+     display: flex;
+    justify-content: space-between;
+}
